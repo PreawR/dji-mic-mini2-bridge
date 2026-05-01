@@ -1,0 +1,27 @@
+{
+    "_comment": "DJI Mic Bridge - Copy to config.json and edit values",
+
+    "opencode": {
+        "base_url": "http://127.0.0.1:51020",
+        "token": null,
+        "_token_help": "API auth token. Leave null to use URL scheme + AppleScript fallback"
+    },
+
+    "shandianshuo": {
+        "key_method": "pynput",
+        "_key_method_help": "Right Option simulation: 'pynput' or 'quartz'"
+    },
+
+    "usb": {
+        "vid": "0x2CA3",
+        "pid": "0x4011",
+        "_vid_pid_help": "DJI Mic USB Vendor/Product IDs from T0.1",
+        "endpoint_addr": "0x81",
+        "_endpoint_help": "Interrupt IN endpoint address",
+        "poll_interval_ms": 10
+    },
+
+    "debounce_ms": 300,
+    "auto_stop_seconds": 30,
+    "_auto_stop_help": "Max recording seconds before auto-stop"
+}

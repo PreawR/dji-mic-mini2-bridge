@@ -1,0 +1,7 @@
+config.json
+*.log
+*.pid
+__pycache__/
+.venv/
+.DS_Store
+.dji_mic_bridge/
