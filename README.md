@@ -1,6 +1,6 @@
 # DJI Mic → OpenCode 语音输入桥接
 
-一键按下 DJI Mic 发射器按钮，唤醒 OpenCode、启动闪电说录音、停止后自动发送转录文字。
+一键按下 DJI Mic 发射器按钮，唤醒 OpenCode、启动闪电说录音（闪电说的快捷键绑定了 mac的右option）、停止后自动发送转录文字。
 
 ## 硬件需求
 
